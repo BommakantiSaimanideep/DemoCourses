@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Courses • Learning Hub</title>
+    <style>
+      body { font-family: Arial, Helvetica, sans-serif; margin: 1.5rem; color: #222; }
+      header, footer { text-align:center; }
+      .courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 1rem; }
+      .card { border: 1px solid #ddd; border-radius: 8px; padding: 1rem; background:#fff; }
+      .tech { font-size:0.9rem; color:#444; }
+      nav a { margin: 0 .5rem; text-decoration:none; color:#007acc; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Available Courses ✅</h1>
+      <nav><a href="index.html">Home</a></nav>
+      <p>Choose one of the courses below to view details and technologies covered.</p>
+    </header>
+
+    <main>
+      <section class="courses">
+        <article class="card">
+          <h2><a href="web-development.html">Web Development</a></h2>
+          <p>Learn to build responsive modern websites and web apps.</p>
+          <p class="tech"><strong>Technologies:</strong> HTML, CSS, JavaScript, React, Node.js</p>
+        </article>
+
+        <article class="card">
+          <h2><a href="data-science.html">Data Science</a></h2>
+          <p>Explore data analysis, visualization, and machine learning workflows.</p>
+          <p class="tech"><strong>Technologies:</strong> Python, NumPy, Pandas, scikit-learn, Jupyter</p>
+        </article>
+
+        <article class="card">
+          <h2><a href="cloud-computing.html">Cloud Computing</a></h2>
+          <p>Understand cloud platforms and how to deploy scalable applications.</p>
+          <p class="tech"><strong>Technologies:</strong> AWS/Azure/GCP, Docker, Kubernetes, Terraform</p>
+        </article>
+
+        <article class="card">
+          <h2><a href="mobile-development.html">Mobile Development</a></h2>
+          <p>Build native and cross-platform mobile apps for Android and iOS.</p>
+          <p class="tech"><strong>Technologies:</strong> Android Studio, Xcode, Kotlin, Swift, Flutter</p>
+        </article>
+
+        <article class="card">
+          <h2><a href="devops.html">DevOps</a></h2>
+          <p>Learn automation, CI/CD, and infrastructure as code for reliable delivery.</p>
+          <p class="tech"><strong>Technologies:</strong> Git, GitHub Actions, Docker, Kubernetes, Terraform</p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made with ❤️ • Learning Hub</p>
+    </footer>
+  </body>
+</html>
